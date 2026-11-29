@@ -24,10 +24,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": 0.37,
     "return_2h_pct": 0.74,
-    "return_eod_pct": null,
+    "return_eod_pct": -0.37,
     "max_favorable_pct": 2.58,
     "max_adverse_pct": -3.69,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|LONG|BCH-USD|2",
@@ -54,10 +54,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": 0.83,
     "return_2h_pct": 0.4,
-    "return_eod_pct": null,
-    "max_favorable_pct": 1.82,
+    "return_eod_pct": 1.87,
+    "max_favorable_pct": 2.28,
     "max_adverse_pct": -3.83,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|LONG|SNX-USD|3",
@@ -84,10 +84,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": -0.51,
     "return_2h_pct": -0.14,
-    "return_eod_pct": null,
+    "return_eod_pct": 0.37,
     "max_favorable_pct": 2.21,
     "max_adverse_pct": -3.66,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|LONG|LDO-USD|4",
@@ -114,10 +114,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": -0.32,
     "return_2h_pct": 0.77,
-    "return_eod_pct": null,
+    "return_eod_pct": -1.68,
     "max_favorable_pct": 5.27,
     "max_adverse_pct": -2.95,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|LONG|DOGE-USD|5",
@@ -144,10 +144,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": 0.14,
     "return_2h_pct": 0.16,
-    "return_eod_pct": null,
-    "max_favorable_pct": 3.87,
+    "return_eod_pct": 1.67,
+    "max_favorable_pct": 3.94,
     "max_adverse_pct": -1.99,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|LONG|DOT-USD|6",
@@ -174,10 +174,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": -0.05,
     "return_2h_pct": 0.3,
-    "return_eod_pct": null,
+    "return_eod_pct": -0.56,
     "max_favorable_pct": 1.6,
     "max_adverse_pct": -2.59,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|LONG|SOL-USD|7",
@@ -204,10 +204,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": 0.48,
     "return_2h_pct": 0.67,
-    "return_eod_pct": null,
+    "return_eod_pct": 1.7,
     "max_favorable_pct": 3.75,
     "max_adverse_pct": -1.55,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|LONG|ADA-USD|8",
@@ -234,10 +234,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": -0.15,
     "return_2h_pct": -0.17,
-    "return_eod_pct": null,
-    "max_favorable_pct": 1.73,
+    "return_eod_pct": -0.74,
+    "max_favorable_pct": 1.8,
     "max_adverse_pct": -3.39,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|LONG|NEAR-USD|9",
@@ -264,10 +264,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": -0.29,
     "return_2h_pct": -0.3,
-    "return_eod_pct": null,
-    "max_favorable_pct": 2.39,
+    "return_eod_pct": 0.4,
+    "max_favorable_pct": 2.34,
     "max_adverse_pct": -3.49,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|LONG|INJ-USD|10",
@@ -294,10 +294,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": -1.11,
     "return_2h_pct": -0.92,
-    "return_eod_pct": null,
+    "return_eod_pct": -3.06,
     "max_favorable_pct": 0.21,
     "max_adverse_pct": -5.29,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|SHORT|OP-USD|1",
@@ -324,10 +324,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": -0.05,
     "return_2h_pct": -2.56,
-    "return_eod_pct": null,
+    "return_eod_pct": -5.54,
     "max_favorable_pct": 0.32,
-    "max_adverse_pct": -9.95,
-    "outcome_complete": false
+    "max_adverse_pct": -10.05,
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|SHORT|ATOM-USD|2",
@@ -352,12 +352,12 @@
     "rel_sector": null,
     "rsi": null,
     "momentum_change": "noch nicht vergleichbar",
-    "return_1h_pct": 0.15,
+    "return_1h_pct": 0.25,
     "return_2h_pct": -0.13,
-    "return_eod_pct": null,
-    "max_favorable_pct": 3.32,
+    "return_eod_pct": -0.03,
+    "max_favorable_pct": 3.49,
     "max_adverse_pct": -0.86,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|SHORT|CHZ-USD|3",
@@ -384,10 +384,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": -1.61,
     "return_2h_pct": -1.01,
-    "return_eod_pct": null,
+    "return_eod_pct": 0.86,
     "max_favorable_pct": 2.02,
     "max_adverse_pct": -1.61,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|SHORT|NEO-USD|4",
@@ -414,10 +414,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": -0.78,
     "return_2h_pct": -0.6,
-    "return_eod_pct": null,
+    "return_eod_pct": -1.45,
     "max_favorable_pct": 1.8,
-    "max_adverse_pct": -2.49,
-    "outcome_complete": false
+    "max_adverse_pct": -2.57,
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|SHORT|ICP-USD|5",
@@ -444,10 +444,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": -0.5,
     "return_2h_pct": -0.31,
-    "return_eod_pct": null,
+    "return_eod_pct": -1.99,
     "max_favorable_pct": 1.14,
     "max_adverse_pct": -3.91,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|SHORT|SOL-USD|6",
@@ -474,10 +474,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": -0.48,
     "return_2h_pct": -0.67,
-    "return_eod_pct": null,
+    "return_eod_pct": -1.7,
     "max_favorable_pct": 1.58,
     "max_adverse_pct": -3.75,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|SHORT|AXS-USD|7",
@@ -504,10 +504,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": -0.08,
     "return_2h_pct": -0.52,
-    "return_eod_pct": null,
-    "max_favorable_pct": 2.81,
+    "return_eod_pct": 0.18,
+    "max_favorable_pct": 2.67,
     "max_adverse_pct": -1.77,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|SHORT|XTZ-USD|8",
@@ -534,10 +534,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": -0.09,
     "return_2h_pct": 0.09,
-    "return_eod_pct": null,
-    "max_favorable_pct": 2.55,
+    "return_eod_pct": -0.41,
+    "max_favorable_pct": 2.46,
     "max_adverse_pct": -2.35,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|SHORT|DOGE-USD|9",
@@ -564,10 +564,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": -0.14,
     "return_2h_pct": -0.16,
-    "return_eod_pct": null,
+    "return_eod_pct": -1.67,
     "max_favorable_pct": 2.03,
-    "max_adverse_pct": -3.87,
-    "outcome_complete": false
+    "max_adverse_pct": -3.94,
+    "outcome_complete": true
   },
   {
     "id": "20261129T005339Z|Krypto|SHORT|ONE-USD|10",
@@ -594,10 +594,10 @@
     "momentum_change": "noch nicht vergleichbar",
     "return_1h_pct": -2.58,
     "return_2h_pct": -3.24,
-    "return_eod_pct": null,
+    "return_eod_pct": -11.73,
     "max_favorable_pct": -2.5,
     "max_adverse_pct": -11.73,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|LONG|EOS-USD|1",
@@ -624,10 +624,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.72,
     "return_2h_pct": -0.8,
-    "return_eod_pct": null,
+    "return_eod_pct": -0.96,
     "max_favorable_pct": 0.77,
     "max_adverse_pct": -3.8,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|LONG|CHZ-USD|2",
@@ -654,10 +654,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.14,
     "return_2h_pct": -0.58,
-    "return_eod_pct": null,
+    "return_eod_pct": -2.01,
     "max_favorable_pct": 0.2,
     "max_adverse_pct": -3.12,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|LONG|BCH-USD|3",
@@ -684,10 +684,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.68,
     "return_2h_pct": -0.8,
-    "return_eod_pct": null,
-    "max_favorable_pct": 0.98,
+    "return_eod_pct": 1.02,
+    "max_favorable_pct": 1.43,
     "max_adverse_pct": -4.63,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|LONG|MKR-USD|4",
@@ -713,11 +713,11 @@
     "rsi": null,
     "momentum_change": "stärker",
     "return_1h_pct": -2.53,
-    "return_2h_pct": -1.98,
-    "return_eod_pct": null,
+    "return_2h_pct": -1.93,
+    "return_eod_pct": -1.06,
     "max_favorable_pct": 1.03,
     "max_adverse_pct": -5.22,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|LONG|KAVA-USD|5",
@@ -744,10 +744,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": -0.37,
     "return_2h_pct": 0.74,
-    "return_eod_pct": null,
+    "return_eod_pct": -0.74,
     "max_favorable_pct": 2.21,
     "max_adverse_pct": -4.04,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|LONG|FLOW-USD|6",
@@ -774,10 +774,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": 0.29,
     "return_2h_pct": -0.58,
-    "return_eod_pct": null,
+    "return_eod_pct": -0.5,
     "max_favorable_pct": 1.51,
     "max_adverse_pct": -2.73,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|LONG|ZRX-USD|7",
@@ -804,10 +804,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -1.21,
     "return_2h_pct": -0.89,
-    "return_eod_pct": null,
+    "return_eod_pct": -0.76,
     "max_favorable_pct": 1.13,
     "max_adverse_pct": -3.22,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|LONG|ZEC-USD|8",
@@ -834,10 +834,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": 0.31,
     "return_2h_pct": -0.23,
-    "return_eod_pct": null,
+    "return_eod_pct": 2.29,
     "max_favorable_pct": 5.23,
-    "max_adverse_pct": -4.57,
-    "outcome_complete": false
+    "max_adverse_pct": -4.52,
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|LONG|SNX-USD|9",
@@ -864,10 +864,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.67,
     "return_2h_pct": -0.63,
-    "return_eod_pct": null,
+    "return_eod_pct": 0.87,
     "max_favorable_pct": 2.73,
     "max_adverse_pct": -3.17,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|LONG|NEO-USD|10",
@@ -894,10 +894,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.57,
     "return_2h_pct": -0.73,
-    "return_eod_pct": null,
-    "max_favorable_pct": 1.69,
+    "return_eod_pct": 0.66,
+    "max_favorable_pct": 1.77,
     "max_adverse_pct": -2.53,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|SHORT|OP-USD|1",
@@ -924,10 +924,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -1.64,
     "return_2h_pct": -3.17,
-    "return_eod_pct": null,
+    "return_eod_pct": -5.54,
     "max_favorable_pct": 0.23,
-    "max_adverse_pct": -9.95,
-    "outcome_complete": false
+    "max_adverse_pct": -10.05,
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|SHORT|INJ-USD|2",
@@ -954,10 +954,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.08,
     "return_2h_pct": 0.37,
-    "return_eod_pct": null,
+    "return_eod_pct": 1.96,
     "max_favorable_pct": 4.41,
     "max_adverse_pct": -1.24,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|SHORT|ATOM-USD|3",
@@ -984,10 +984,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.27,
     "return_2h_pct": 0.29,
-    "return_eod_pct": null,
-    "max_favorable_pct": 3.06,
+    "return_eod_pct": -0.28,
+    "max_favorable_pct": 3.24,
     "max_adverse_pct": -1.11,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|SHORT|CRV-USD|4",
@@ -1014,10 +1014,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": -0.94,
     "return_2h_pct": -0.82,
-    "return_eod_pct": null,
+    "return_eod_pct": 1.11,
     "max_favorable_pct": 4.01,
     "max_adverse_pct": -1.35,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|SHORT|BAT-USD|5",
@@ -1044,10 +1044,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": 0.05,
     "return_2h_pct": -0.04,
-    "return_eod_pct": null,
+    "return_eod_pct": -1.72,
     "max_favorable_pct": 3.03,
     "max_adverse_pct": -2.39,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|SHORT|THETA-USD|6",
@@ -1074,10 +1074,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": -0.02,
     "return_2h_pct": 0.0,
-    "return_eod_pct": null,
-    "max_favorable_pct": 2.47,
+    "return_eod_pct": -1.21,
+    "max_favorable_pct": 2.52,
     "max_adverse_pct": -2.72,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|SHORT|ETC-USD|7",
@@ -1104,10 +1104,10 @@
     "momentum_change": "gleich",
     "return_1h_pct": 0.39,
     "return_2h_pct": 0.3,
-    "return_eod_pct": null,
+    "return_eod_pct": -0.62,
     "max_favorable_pct": 1.99,
     "max_adverse_pct": -2.52,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|SHORT|LDO-USD|8",
@@ -1134,10 +1134,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": -0.49,
     "return_2h_pct": -0.14,
-    "return_eod_pct": null,
+    "return_eod_pct": 1.35,
     "max_favorable_pct": 2.7,
     "max_adverse_pct": -5.63,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|SHORT|ADA-USD|9",
@@ -1164,10 +1164,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": 0.3,
     "return_2h_pct": 0.33,
-    "return_eod_pct": null,
+    "return_eod_pct": 0.6,
     "max_favorable_pct": 3.37,
-    "max_adverse_pct": -1.87,
-    "outcome_complete": false
+    "max_adverse_pct": -1.94,
+    "outcome_complete": true
   },
   {
     "id": "20261129T021945Z|Krypto|SHORT|AXS-USD|10",
@@ -1193,11 +1193,11 @@
     "rsi": null,
     "momentum_change": "schwächer",
     "return_1h_pct": 0.0,
-    "return_2h_pct": 0.16,
-    "return_eod_pct": null,
-    "max_favorable_pct": 2.89,
+    "return_2h_pct": 0.13,
+    "return_eod_pct": 0.26,
+    "max_favorable_pct": 2.76,
     "max_adverse_pct": -1.69,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|LONG|LINK-USD|1",
@@ -1224,10 +1224,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -1.03,
     "return_2h_pct": -2.19,
-    "return_eod_pct": null,
-    "max_favorable_pct": 1.13,
-    "max_adverse_pct": -2.56,
-    "outcome_complete": false
+    "return_eod_pct": -0.81,
+    "max_favorable_pct": 1.19,
+    "max_adverse_pct": -2.6,
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|LONG|ICP-USD|2",
@@ -1254,10 +1254,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -1.23,
     "return_2h_pct": -1.79,
-    "return_eod_pct": null,
+    "return_eod_pct": 0.87,
     "max_favorable_pct": 2.77,
     "max_adverse_pct": -2.22,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|LONG|ATOM-USD|3",
@@ -1284,10 +1284,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -1.93,
     "return_2h_pct": -2.6,
-    "return_eod_pct": null,
+    "return_eod_pct": 0.12,
     "max_favorable_pct": 0.94,
-    "max_adverse_pct": -3.13,
-    "outcome_complete": false
+    "max_adverse_pct": -3.29,
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|LONG|1INCH-USD|4",
@@ -1314,10 +1314,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.91,
     "return_2h_pct": -1.94,
-    "return_eod_pct": null,
+    "return_eod_pct": -0.29,
     "max_favorable_pct": 1.79,
     "max_adverse_pct": -2.47,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|LONG|TRX-USD|5",
@@ -1344,10 +1344,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": -0.28,
     "return_2h_pct": -0.46,
-    "return_eod_pct": null,
+    "return_eod_pct": -0.45,
     "max_favorable_pct": 0.03,
     "max_adverse_pct": -1.11,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|LONG|SOL-USD|6",
@@ -1374,10 +1374,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -1.32,
     "return_2h_pct": -1.9,
-    "return_eod_pct": null,
+    "return_eod_pct": 0.93,
     "max_favorable_pct": 2.97,
     "max_adverse_pct": -2.29,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|LONG|ETH-USD|7",
@@ -1403,11 +1403,11 @@
     "rsi": 50.8,
     "momentum_change": "gleich",
     "return_1h_pct": -1.54,
-    "return_2h_pct": -2.24,
-    "return_eod_pct": null,
+    "return_2h_pct": -2.22,
+    "return_eod_pct": 0.37,
     "max_favorable_pct": 1.85,
     "max_adverse_pct": -2.71,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|LONG|DOGE-USD|8",
@@ -1434,10 +1434,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -1.21,
     "return_2h_pct": -1.56,
-    "return_eod_pct": null,
-    "max_favorable_pct": 3.87,
+    "return_eod_pct": 1.67,
+    "max_favorable_pct": 3.94,
     "max_adverse_pct": -1.99,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|LONG|ETC-USD|9",
@@ -1464,10 +1464,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.92,
     "return_2h_pct": -1.27,
-    "return_eod_pct": null,
+    "return_eod_pct": 0.95,
     "max_favorable_pct": 2.86,
     "max_adverse_pct": -1.62,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|LONG|EOS-USD|10",
@@ -1494,10 +1494,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.77,
     "return_2h_pct": -1.57,
-    "return_eod_pct": null,
+    "return_eod_pct": 1.33,
     "max_favorable_pct": 3.09,
     "max_adverse_pct": -1.59,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|SHORT|MKR-USD|1",
@@ -1524,10 +1524,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": 0.46,
     "return_2h_pct": 0.76,
-    "return_eod_pct": null,
+    "return_eod_pct": -2.73,
     "max_favorable_pct": 1.61,
     "max_adverse_pct": -4.9,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|SHORT|KAVA-USD|2",
@@ -1554,10 +1554,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -3.83,
     "return_2h_pct": -3.07,
-    "return_eod_pct": null,
+    "return_eod_pct": -3.45,
     "max_favorable_pct": -0.38,
     "max_adverse_pct": -6.51,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|SHORT|THETA-USD|3",
@@ -1584,10 +1584,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": 0.77,
     "return_2h_pct": 1.02,
-    "return_eod_pct": null,
-    "max_favorable_pct": 1.2,
+    "return_eod_pct": -2.49,
+    "max_favorable_pct": 1.25,
     "max_adverse_pct": -4.02,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|SHORT|AXS-USD|4",
@@ -1614,10 +1614,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": 0.69,
     "return_2h_pct": 1.28,
-    "return_eod_pct": null,
-    "max_favorable_pct": 1.94,
+    "return_eod_pct": -0.67,
+    "max_favorable_pct": 1.8,
     "max_adverse_pct": -2.64,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|SHORT|CRV-USD|5",
@@ -1644,10 +1644,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": 1.59,
     "return_2h_pct": 2.24,
-    "return_eod_pct": null,
+    "return_eod_pct": 0.12,
     "max_favorable_pct": 2.98,
     "max_adverse_pct": -1.54,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|SHORT|EOS-USD|6",
@@ -1674,10 +1674,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": 0.77,
     "return_2h_pct": 1.57,
-    "return_eod_pct": null,
+    "return_eod_pct": -1.33,
     "max_favorable_pct": 1.61,
     "max_adverse_pct": -3.09,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|SHORT|ROSE-USD|7",
@@ -1704,10 +1704,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": 0.83,
     "return_2h_pct": 2.55,
-    "return_eod_pct": null,
+    "return_eod_pct": 0.05,
     "max_favorable_pct": 2.61,
     "max_adverse_pct": -2.67,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|SHORT|BCH-USD|8",
@@ -1734,10 +1734,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": 1.47,
     "return_2h_pct": 2.17,
-    "return_eod_pct": null,
+    "return_eod_pct": -3.17,
     "max_favorable_pct": 2.67,
-    "max_adverse_pct": -3.12,
-    "outcome_complete": false
+    "max_adverse_pct": -3.59,
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|SHORT|VET-USD|9",
@@ -1764,10 +1764,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.22,
     "return_2h_pct": 0.78,
-    "return_eod_pct": null,
+    "return_eod_pct": -0.33,
     "max_favorable_pct": 1.1,
     "max_adverse_pct": -2.52,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T081331Z|Krypto|SHORT|ZRX-USD|10",
@@ -1794,10 +1794,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": 0.42,
     "return_2h_pct": 1.02,
-    "return_eod_pct": null,
+    "return_eod_pct": -0.93,
     "max_favorable_pct": 1.6,
     "max_adverse_pct": -2.86,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|LONG|LDO-USD|1",
@@ -1822,12 +1822,12 @@
     "rel_sector": null,
     "rsi": 63.1,
     "momentum_change": "gleich",
-    "return_1h_pct": 3.68,
+    "return_1h_pct": 3.75,
     "return_2h_pct": 0.27,
-    "return_eod_pct": null,
+    "return_eod_pct": -2.01,
     "max_favorable_pct": 4.92,
-    "max_adverse_pct": -1.85,
-    "outcome_complete": false
+    "max_adverse_pct": -2.26,
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|LONG|ONE-USD|2",
@@ -1854,10 +1854,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": 11.15,
     "return_2h_pct": 11.15,
-    "return_eod_pct": null,
+    "return_eod_pct": 11.73,
     "max_favorable_pct": 11.73,
     "max_adverse_pct": 11.15,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|LONG|KAVA-USD|3",
@@ -1884,10 +1884,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": 0.37,
     "return_2h_pct": 1.12,
-    "return_eod_pct": null,
+    "return_eod_pct": 0.37,
     "max_favorable_pct": 3.35,
     "max_adverse_pct": 0.0,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|LONG|LINK-USD|4",
@@ -1913,11 +1913,11 @@
     "rsi": 34.0,
     "momentum_change": "schwächer",
     "return_1h_pct": 1.06,
-    "return_2h_pct": 1.02,
-    "return_eod_pct": null,
-    "max_favorable_pct": 3.4,
+    "return_2h_pct": 1.03,
+    "return_eod_pct": 1.41,
+    "max_favorable_pct": 3.46,
     "max_adverse_pct": -0.21,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|LONG|TRX-USD|5",
@@ -1943,11 +1943,11 @@
     "rsi": 32.3,
     "momentum_change": "gleich",
     "return_1h_pct": -0.38,
-    "return_2h_pct": -0.52,
-    "return_eod_pct": null,
+    "return_2h_pct": -0.51,
+    "return_eod_pct": 0.02,
     "max_favorable_pct": 0.34,
     "max_adverse_pct": -0.65,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|LONG|OP-USD|6",
@@ -1974,10 +1974,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": 1.59,
     "return_2h_pct": 3.1,
-    "return_eod_pct": null,
-    "max_favorable_pct": 8.48,
+    "return_eod_pct": 4.12,
+    "max_favorable_pct": 8.57,
     "max_adverse_pct": -0.31,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|LONG|MKR-USD|7",
@@ -2004,10 +2004,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": -0.34,
     "return_2h_pct": 1.15,
-    "return_eod_pct": null,
+    "return_eod_pct": 3.52,
     "max_favorable_pct": 5.71,
     "max_adverse_pct": -0.83,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|LONG|FLOW-USD|8",
@@ -2034,10 +2034,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": 0.15,
     "return_2h_pct": 0.22,
-    "return_eod_pct": null,
+    "return_eod_pct": 0.95,
     "max_favorable_pct": 2.99,
     "max_adverse_pct": -1.31,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|LONG|CHZ-USD|9",
@@ -2064,10 +2064,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": -0.06,
     "return_2h_pct": -0.48,
-    "return_eod_pct": null,
+    "return_eod_pct": 0.32,
     "max_favorable_pct": 2.29,
     "max_adverse_pct": -0.81,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|LONG|XTZ-USD|10",
@@ -2094,10 +2094,10 @@
     "momentum_change": "schwächer",
     "return_1h_pct": 0.82,
     "return_2h_pct": 0.78,
-    "return_eod_pct": null,
+    "return_eod_pct": 1.46,
     "max_favorable_pct": 3.43,
     "max_adverse_pct": -0.14,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|SHORT|NEAR-USD|1",
@@ -2124,10 +2124,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -1.63,
     "return_2h_pct": -1.9,
-    "return_eod_pct": null,
+    "return_eod_pct": -3.55,
     "max_favorable_pct": 0.13,
-    "max_adverse_pct": -5.6,
-    "outcome_complete": false
+    "max_adverse_pct": -5.55,
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|SHORT|BCH-USD|2",
@@ -2154,10 +2154,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.81,
     "return_2h_pct": -0.92,
-    "return_eod_pct": null,
+    "return_eod_pct": -5.46,
     "max_favorable_pct": 0.32,
-    "max_adverse_pct": -5.41,
-    "outcome_complete": false
+    "max_adverse_pct": -5.89,
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|SHORT|IOTA-USD|3",
@@ -2183,11 +2183,11 @@
     "rsi": 17.7,
     "momentum_change": "stärker",
     "return_1h_pct": -0.65,
-    "return_2h_pct": -0.58,
-    "return_eod_pct": null,
+    "return_2h_pct": -0.64,
+    "return_eod_pct": -0.74,
     "max_favorable_pct": 0.04,
     "max_adverse_pct": -3.14,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|SHORT|EOS-USD|4",
@@ -2214,10 +2214,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.55,
     "return_2h_pct": -0.54,
-    "return_eod_pct": null,
+    "return_eod_pct": -3.02,
     "max_favorable_pct": -0.06,
     "max_adverse_pct": -4.82,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|SHORT|ZEC-USD|5",
@@ -2244,10 +2244,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -3.38,
     "return_2h_pct": -3.49,
-    "return_eod_pct": null,
-    "max_favorable_pct": 0.47,
+    "return_eod_pct": -6.61,
+    "max_favorable_pct": 0.5,
     "max_adverse_pct": -9.66,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|SHORT|FIL-USD|6",
@@ -2273,11 +2273,11 @@
     "rsi": 19.2,
     "momentum_change": "stärker",
     "return_1h_pct": -1.05,
-    "return_2h_pct": -1.49,
-    "return_eod_pct": null,
+    "return_2h_pct": -1.29,
+    "return_eod_pct": -4.12,
     "max_favorable_pct": 0.41,
     "max_adverse_pct": -5.69,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|SHORT|INJ-USD|7",
@@ -2304,10 +2304,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -1.97,
     "return_2h_pct": -2.36,
-    "return_eod_pct": null,
+    "return_eod_pct": -1.76,
     "max_favorable_pct": 0.0,
     "max_adverse_pct": -5.08,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|SHORT|1INCH-USD|8",
@@ -2334,10 +2334,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.24,
     "return_2h_pct": -0.75,
-    "return_eod_pct": null,
+    "return_eod_pct": -1.75,
     "max_favorable_pct": -0.07,
     "max_adverse_pct": -3.88,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|SHORT|AVAX-USD|9",
@@ -2364,10 +2364,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.88,
     "return_2h_pct": -1.12,
-    "return_eod_pct": null,
+    "return_eod_pct": -2.44,
     "max_favorable_pct": 0.1,
     "max_adverse_pct": -4.51,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T104145Z|Krypto|SHORT|ROSE-USD|10",
@@ -2394,10 +2394,10 @@
     "momentum_change": "stärker",
     "return_1h_pct": -0.95,
     "return_2h_pct": -0.98,
-    "return_eod_pct": null,
+    "return_eod_pct": -2.39,
     "max_favorable_pct": 0.17,
     "max_adverse_pct": -5.17,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|LONG|DASH-USD|1",
@@ -2423,11 +2423,11 @@
     "rsi": 75.4,
     "momentum_change": "stärker",
     "return_1h_pct": -0.85,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
+    "return_2h_pct": -0.91,
+    "return_eod_pct": -2.03,
     "max_favorable_pct": -0.05,
-    "max_adverse_pct": -1.07,
-    "outcome_complete": false
+    "max_adverse_pct": -2.5,
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|LONG|ZEC-USD|2",
@@ -2453,11 +2453,11 @@
     "rsi": 67.6,
     "momentum_change": "gleich",
     "return_1h_pct": 0.52,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
+    "return_2h_pct": 1.47,
+    "return_eod_pct": -0.74,
     "max_favorable_pct": 2.1,
-    "max_adverse_pct": -0.85,
-    "outcome_complete": false
+    "max_adverse_pct": -1.33,
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|LONG|EOS-USD|3",
@@ -2483,11 +2483,11 @@
     "rsi": 78.8,
     "momentum_change": "stärker",
     "return_1h_pct": 0.61,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
+    "return_2h_pct": -0.11,
+    "return_eod_pct": -1.11,
     "max_favorable_pct": 0.61,
-    "max_adverse_pct": -0.52,
-    "outcome_complete": false
+    "max_adverse_pct": -1.12,
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|LONG|DOGE-USD|4",
@@ -2513,11 +2513,11 @@
     "rsi": 74.6,
     "momentum_change": "stärker",
     "return_1h_pct": 0.43,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": 1.0,
-    "max_adverse_pct": -0.81,
-    "outcome_complete": false
+    "return_2h_pct": -0.09,
+    "return_eod_pct": -1.14,
+    "max_favorable_pct": 1.07,
+    "max_adverse_pct": -1.48,
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|LONG|THETA-USD|5",
@@ -2543,11 +2543,11 @@
     "rsi": 77.4,
     "momentum_change": "stärker",
     "return_1h_pct": 0.02,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
+    "return_2h_pct": -0.27,
+    "return_eod_pct": -1.1,
     "max_favorable_pct": 0.38,
-    "max_adverse_pct": -0.8,
-    "outcome_complete": false
+    "max_adverse_pct": -1.27,
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|LONG|ALGO-USD|6",
@@ -2573,11 +2573,11 @@
     "rsi": 73.4,
     "momentum_change": "gleich",
     "return_1h_pct": -0.1,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
+    "return_2h_pct": -0.26,
+    "return_eod_pct": -0.98,
     "max_favorable_pct": 0.73,
-    "max_adverse_pct": -0.87,
-    "outcome_complete": false
+    "max_adverse_pct": -1.47,
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|LONG|SHIB-USD|7",
@@ -2633,11 +2633,11 @@
     "rsi": 65.3,
     "momentum_change": "stärker",
     "return_1h_pct": 0.89,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
+    "return_2h_pct": 0.72,
+    "return_eod_pct": -0.08,
     "max_favorable_pct": 1.43,
-    "max_adverse_pct": -0.58,
-    "outcome_complete": false
+    "max_adverse_pct": -0.76,
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|LONG|MKR-USD|9",
@@ -2663,11 +2663,11 @@
     "rsi": 71.0,
     "momentum_change": "stärker",
     "return_1h_pct": 2.08,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
+    "return_2h_pct": 1.14,
+    "return_eod_pct": -0.03,
     "max_favorable_pct": 2.08,
     "max_adverse_pct": -0.09,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|LONG|SOL-USD|10",
@@ -2693,11 +2693,11 @@
     "rsi": 68.0,
     "momentum_change": "stärker",
     "return_1h_pct": 0.43,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
+    "return_2h_pct": 0.07,
+    "return_eod_pct": -1.01,
     "max_favorable_pct": 0.99,
-    "max_adverse_pct": -0.54,
-    "outcome_complete": false
+    "max_adverse_pct": -1.35,
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|SHORT|INJ-USD|1",
@@ -2723,11 +2723,11 @@
     "rsi": 47.4,
     "momentum_change": "schwächer",
     "return_1h_pct": -0.76,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": 0.67,
+    "return_2h_pct": -0.85,
+    "return_eod_pct": 0.96,
+    "max_favorable_pct": 1.42,
     "max_adverse_pct": -1.74,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|SHORT|QNT-USD|2",
@@ -2753,11 +2753,11 @@
     "rsi": 48.0,
     "momentum_change": "schwächer",
     "return_1h_pct": -0.05,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": 1.11,
+    "return_2h_pct": 0.61,
+    "return_eod_pct": 2.01,
+    "max_favorable_pct": 2.37,
     "max_adverse_pct": -0.52,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|SHORT|LINK-USD|3",
@@ -2783,11 +2783,11 @@
     "rsi": 51.2,
     "momentum_change": "gleich",
     "return_1h_pct": -0.63,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": 0.24,
-    "max_adverse_pct": -1.41,
-    "outcome_complete": false
+    "return_2h_pct": -0.42,
+    "return_eod_pct": 0.49,
+    "max_favorable_pct": 1.02,
+    "max_adverse_pct": -1.37,
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|SHORT|ICP-USD|4",
@@ -2813,11 +2813,11 @@
     "rsi": 55.4,
     "momentum_change": "stärker",
     "return_1h_pct": -0.65,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": 0.31,
+    "return_2h_pct": -0.06,
+    "return_eod_pct": 0.72,
+    "max_favorable_pct": 1.17,
     "max_adverse_pct": -1.08,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|SHORT|CRV-USD|5",
@@ -2843,11 +2843,11 @@
     "rsi": 62.6,
     "momentum_change": "schwächer",
     "return_1h_pct": -0.47,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": 0.47,
+    "return_2h_pct": 0.12,
+    "return_eod_pct": 0.7,
+    "max_favorable_pct": 1.61,
     "max_adverse_pct": -0.94,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|SHORT|LDO-USD|6",
@@ -2873,11 +2873,11 @@
     "rsi": 48.3,
     "momentum_change": "schwächer",
     "return_1h_pct": -1.06,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": 0.61,
+    "return_2h_pct": 0.65,
+    "return_eod_pct": 1.35,
+    "max_favorable_pct": 1.62,
     "max_adverse_pct": -1.15,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|SHORT|MKR-USD|7",
@@ -2903,11 +2903,11 @@
     "rsi": 71.0,
     "momentum_change": "schwächer",
     "return_1h_pct": -2.08,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
+    "return_2h_pct": -1.14,
+    "return_eod_pct": 0.03,
     "max_favorable_pct": 0.09,
     "max_adverse_pct": -2.08,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|SHORT|CHZ-USD|8",
@@ -2933,11 +2933,11 @@
     "rsi": 54.9,
     "momentum_change": "schwächer",
     "return_1h_pct": -0.88,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": 0.11,
+    "return_2h_pct": 0.13,
+    "return_eod_pct": 0.86,
+    "max_favorable_pct": 1.27,
     "max_adverse_pct": -1.08,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|SHORT|TRX-USD|9",
@@ -2963,11 +2963,11 @@
     "rsi": 51.0,
     "momentum_change": "schwächer",
     "return_1h_pct": -0.15,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": 0.09,
+    "return_2h_pct": 0.04,
+    "return_eod_pct": 0.05,
+    "max_favorable_pct": 0.13,
     "max_adverse_pct": -0.17,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T171609Z|Krypto|SHORT|OP-USD|10",
@@ -2993,11 +2993,11 @@
     "rsi": 60.1,
     "momentum_change": "schwächer",
     "return_1h_pct": 0.43,
-    "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": 0.89,
+    "return_2h_pct": 0.6,
+    "return_eod_pct": 2.0,
+    "max_favorable_pct": 2.07,
     "max_adverse_pct": -1.01,
-    "outcome_complete": false
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|LONG|ZEC-USD|1",
@@ -3022,12 +3022,12 @@
     "rel_sector": null,
     "rsi": 70.3,
     "momentum_change": "stärker",
-    "return_1h_pct": null,
+    "return_1h_pct": -1.84,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": -2.59,
+    "max_favorable_pct": -0.1,
+    "max_adverse_pct": -3.17,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|LONG|BCH-USD|2",
@@ -3052,12 +3052,12 @@
     "rel_sector": null,
     "rsi": 74.7,
     "momentum_change": "stärker",
-    "return_1h_pct": null,
+    "return_1h_pct": -0.13,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": 0.09,
+    "max_favorable_pct": 0.5,
+    "max_adverse_pct": -0.59,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|LONG|NEAR-USD|3",
@@ -3082,12 +3082,12 @@
     "rel_sector": null,
     "rsi": 65.9,
     "momentum_change": "stärker",
-    "return_1h_pct": null,
+    "return_1h_pct": -1.24,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": -1.47,
+    "max_favorable_pct": -0.24,
+    "max_adverse_pct": -1.96,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|LONG|SHIB-USD|4",
@@ -3142,12 +3142,12 @@
     "rel_sector": null,
     "rsi": 69.3,
     "momentum_change": "stärker",
-    "return_1h_pct": null,
+    "return_1h_pct": -1.25,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": -1.27,
+    "max_favorable_pct": -0.01,
+    "max_adverse_pct": -1.27,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|LONG|FIL-USD|6",
@@ -3172,12 +3172,12 @@
     "rel_sector": null,
     "rsi": 66.6,
     "momentum_change": "stärker",
-    "return_1h_pct": null,
+    "return_1h_pct": -0.56,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": -0.88,
+    "max_favorable_pct": 0.29,
+    "max_adverse_pct": -1.56,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|LONG|SNX-USD|7",
@@ -3202,12 +3202,12 @@
     "rel_sector": null,
     "rsi": 78.8,
     "momentum_change": "stärker",
-    "return_1h_pct": null,
+    "return_1h_pct": -0.85,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": -1.81,
+    "max_favorable_pct": -0.85,
+    "max_adverse_pct": -1.81,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|LONG|EOS-USD|8",
@@ -3232,12 +3232,12 @@
     "rel_sector": null,
     "rsi": 71.5,
     "momentum_change": "stärker",
-    "return_1h_pct": null,
+    "return_1h_pct": -0.59,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": -1.43,
+    "max_favorable_pct": -0.31,
+    "max_adverse_pct": -1.43,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|LONG|SOL-USD|9",
@@ -3262,12 +3262,12 @@
     "rel_sector": null,
     "rsi": 68.1,
     "momentum_change": "stärker",
-    "return_1h_pct": null,
+    "return_1h_pct": -0.88,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": -1.6,
+    "max_favorable_pct": -0.25,
+    "max_adverse_pct": -1.93,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|LONG|LINK-USD|10",
@@ -3292,12 +3292,12 @@
     "rel_sector": null,
     "rsi": 60.0,
     "momentum_change": "gleich",
-    "return_1h_pct": null,
+    "return_1h_pct": -0.59,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": -1.24,
+    "max_favorable_pct": -0.15,
+    "max_adverse_pct": -1.75,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|SHORT|LDO-USD|1",
@@ -3322,12 +3322,12 @@
     "rel_sector": null,
     "rsi": 46.8,
     "momentum_change": "stärker",
-    "return_1h_pct": null,
+    "return_1h_pct": 0.42,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": 1.05,
+    "max_favorable_pct": 1.32,
+    "max_adverse_pct": -0.23,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|SHORT|IOTA-USD|2",
@@ -3352,12 +3352,12 @@
     "rel_sector": null,
     "rsi": 47.7,
     "momentum_change": "schwächer",
-    "return_1h_pct": null,
+    "return_1h_pct": 0.42,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": 1.18,
+    "max_favorable_pct": 1.36,
+    "max_adverse_pct": 0.05,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|SHORT|OP-USD|3",
@@ -3382,12 +3382,12 @@
     "rel_sector": null,
     "rsi": 55.7,
     "momentum_change": "stärker",
-    "return_1h_pct": null,
+    "return_1h_pct": 0.73,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": 1.73,
+    "max_favorable_pct": 1.79,
+    "max_adverse_pct": -0.06,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|SHORT|BAT-USD|4",
@@ -3412,12 +3412,12 @@
     "rel_sector": null,
     "rsi": 57.4,
     "momentum_change": "stärker",
-    "return_1h_pct": null,
+    "return_1h_pct": -0.69,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": -0.47,
+    "max_favorable_pct": 0.38,
+    "max_adverse_pct": -0.92,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|SHORT|KAVA-USD|5",
@@ -3442,12 +3442,12 @@
     "rel_sector": null,
     "rsi": 49.3,
     "momentum_change": "stärker",
-    "return_1h_pct": null,
+    "return_1h_pct": 1.09,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": 1.46,
+    "max_favorable_pct": 1.48,
+    "max_adverse_pct": -0.36,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|SHORT|CRV-USD|6",
@@ -3472,12 +3472,12 @@
     "rel_sector": null,
     "rsi": 58.6,
     "momentum_change": "gleich",
-    "return_1h_pct": null,
+    "return_1h_pct": 0.76,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": 1.0,
+    "max_favorable_pct": 1.91,
+    "max_adverse_pct": -0.06,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|SHORT|QNT-USD|7",
@@ -3502,12 +3502,12 @@
     "rel_sector": null,
     "rsi": 48.5,
     "momentum_change": "schwächer",
-    "return_1h_pct": null,
+    "return_1h_pct": 1.3,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": 1.88,
+    "max_favorable_pct": 2.24,
+    "max_adverse_pct": 0.19,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|SHORT|TRX-USD|8",
@@ -3532,12 +3532,12 @@
     "rel_sector": null,
     "rsi": 50.3,
     "momentum_change": "gleich",
-    "return_1h_pct": null,
+    "return_1h_pct": 0.07,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": 0.05,
+    "max_favorable_pct": 0.13,
+    "max_adverse_pct": 0.01,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|SHORT|MKR-USD|9",
@@ -3562,12 +3562,12 @@
     "rel_sector": null,
     "rsi": 69.3,
     "momentum_change": "schwächer",
-    "return_1h_pct": null,
+    "return_1h_pct": 1.25,
     "return_2h_pct": null,
-    "return_eod_pct": null,
-    "max_favorable_pct": null,
-    "max_adverse_pct": null,
-    "outcome_complete": false
+    "return_eod_pct": 1.27,
+    "max_favorable_pct": 1.29,
+    "max_adverse_pct": 0.01,
+    "outcome_complete": true
   },
   {
     "id": "20261129T192747Z|Krypto|SHORT|CHZ-USD|10",
@@ -3592,6 +3592,606 @@
     "rel_sector": null,
     "rsi": 55.3,
     "momentum_change": "schwächer",
+    "return_1h_pct": 0.25,
+    "return_2h_pct": null,
+    "return_eod_pct": 0.86,
+    "max_favorable_pct": 1.27,
+    "max_adverse_pct": -0.32,
+    "outcome_complete": true
+  },
+  {
+    "id": "20261129T212523Z|Krypto|LONG|BCH-USD|1",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "LONG",
+    "rank": 1,
+    "symbol": "BCH-USD",
+    "name": "Bitcoin Cash",
+    "signal": "KEIN EINSTIEG",
+    "score": 46.0,
+    "signal_price": 215.03,
+    "day_pct": 1.81,
+    "m1": -0.03,
+    "m2": 0.09,
+    "m3": 1.5,
+    "stability": 54.0,
+    "volume_ratio": 1.3,
+    "rel_index": 0.92,
+    "rel_sector": null,
+    "rsi": 68.0,
+    "momentum_change": "schwächer",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|LONG|OP-USD|2",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "LONG",
+    "rank": 2,
+    "symbol": "OP-USD",
+    "name": "Optimism",
+    "signal": "KEIN EINSTIEG",
+    "score": 31.0,
+    "signal_price": 0.07,
+    "day_pct": 2.72,
+    "m1": -1.34,
+    "m2": -1.76,
+    "m3": -2.48,
+    "stability": 20.0,
+    "volume_ratio": 14.71,
+    "rel_index": 1.82,
+    "rel_sector": null,
+    "rsi": 40.0,
+    "momentum_change": "schwächer",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|LONG|ONE-USD|3",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "LONG",
+    "rank": 3,
+    "symbol": "ONE-USD",
+    "name": "Harmony",
+    "signal": "KEIN EINSTIEG",
+    "score": 28.0,
+    "signal_price": 0.0003,
+    "day_pct": 8.21,
+    "m1": 0.0,
+    "m2": 0.0,
+    "m3": 0.17,
+    "stability": 12.0,
+    "volume_ratio": 0.45,
+    "rel_index": 7.31,
+    "rel_sector": null,
+    "rsi": 81.7,
+    "momentum_change": "gleich",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|LONG|LINK-USD|4",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "LONG",
+    "rank": 4,
+    "symbol": "LINK-USD",
+    "name": "Chainlink",
+    "signal": "KEIN EINSTIEG",
+    "score": 25.0,
+    "signal_price": 9.18,
+    "day_pct": 1.44,
+    "m1": -0.68,
+    "m2": -1.24,
+    "m3": -0.84,
+    "stability": 25.0,
+    "volume_ratio": 1.78,
+    "rel_index": 0.54,
+    "rel_sector": null,
+    "rsi": 38.9,
+    "momentum_change": "gleich",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|LONG|ALGO-USD|5",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "LONG",
+    "rank": 5,
+    "symbol": "ALGO-USD",
+    "name": "Algorand",
+    "signal": "KEIN EINSTIEG",
+    "score": 25.0,
+    "signal_price": 0.0789,
+    "day_pct": 1.67,
+    "m1": -0.77,
+    "m2": -0.85,
+    "m3": -0.69,
+    "stability": 21.0,
+    "volume_ratio": 1.49,
+    "rel_index": 0.78,
+    "rel_sector": null,
+    "rsi": 44.7,
+    "momentum_change": "schwächer",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|LONG|ZEC-USD|6",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "LONG",
+    "rank": 6,
+    "symbol": "ZEC-USD",
+    "name": "Zcash",
+    "signal": "KEIN EINSTIEG",
+    "score": 24.0,
+    "signal_price": 740.23,
+    "day_pct": 3.18,
+    "m1": -1.23,
+    "m2": -2.59,
+    "m3": -1.53,
+    "stability": 17.0,
+    "volume_ratio": 0.89,
+    "rel_index": 2.29,
+    "rel_sector": null,
+    "rsi": 46.7,
+    "momentum_change": "gleich",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|LONG|ATOM-USD|7",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "LONG",
+    "rank": 7,
+    "symbol": "ATOM-USD",
+    "name": "Cosmos",
+    "signal": "KEIN EINSTIEG",
+    "score": 22.0,
+    "signal_price": 1.1672,
+    "day_pct": -0.38,
+    "m1": -0.05,
+    "m2": -0.21,
+    "m3": 0.42,
+    "stability": 21.0,
+    "volume_ratio": 1.66,
+    "rel_index": -1.27,
+    "rel_sector": null,
+    "rsi": 55.8,
+    "momentum_change": "gleich",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|LONG|BAT-USD|8",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "LONG",
+    "rank": 8,
+    "symbol": "BAT-USD",
+    "name": "Basic Attention Token",
+    "signal": "KEIN EINSTIEG",
+    "score": 21.0,
+    "signal_price": 0.0741,
+    "day_pct": 0.27,
+    "m1": -0.19,
+    "m2": 0.49,
+    "m3": 0.16,
+    "stability": 36.0,
+    "volume_ratio": 0.63,
+    "rel_index": -0.63,
+    "rel_sector": null,
+    "rsi": 58.9,
+    "momentum_change": "schwächer",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|LONG|SHIB-USD|9",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "LONG",
+    "rank": 9,
+    "symbol": "SHIB-USD",
+    "name": "Shiba Inu",
+    "signal": "KEIN EINSTIEG",
+    "score": 20.0,
+    "signal_price": 0.0,
+    "day_pct": 1.12,
+    "m1": -0.83,
+    "m2": -1.91,
+    "m3": -1.1,
+    "stability": 8.0,
+    "volume_ratio": 1.7,
+    "rel_index": 0.23,
+    "rel_sector": null,
+    "rsi": 41.4,
+    "momentum_change": "stärker",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|LONG|ICP-USD|10",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "LONG",
+    "rank": 10,
+    "symbol": "ICP-USD",
+    "name": "Internet Computer",
+    "signal": "KEIN EINSTIEG",
+    "score": 20.0,
+    "signal_price": 1.9209,
+    "day_pct": 1.51,
+    "m1": -0.89,
+    "m2": -1.57,
+    "m3": -0.93,
+    "stability": 22.0,
+    "volume_ratio": 1.0,
+    "rel_index": 0.61,
+    "rel_sector": null,
+    "rsi": 41.3,
+    "momentum_change": "schwächer",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|SHORT|QNT-USD|1",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "SHORT",
+    "rank": 1,
+    "symbol": "QNT-USD",
+    "name": "Quant",
+    "signal": "BEOBACHTEN",
+    "score": 68.0,
+    "signal_price": 136.98,
+    "day_pct": -3.07,
+    "m1": -1.05,
+    "m2": -1.88,
+    "m3": -1.2,
+    "stability": 54.0,
+    "volume_ratio": 0.83,
+    "rel_index": -3.97,
+    "rel_sector": null,
+    "rsi": 31.5,
+    "momentum_change": "stärker",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|SHORT|LDO-USD|2",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "SHORT",
+    "rank": 2,
+    "symbol": "LDO-USD",
+    "name": "Lido DAO",
+    "signal": "BEOBACHTEN",
+    "score": 66.0,
+    "signal_price": 0.233,
+    "day_pct": -1.47,
+    "m1": -1.09,
+    "m2": -1.07,
+    "m3": -1.83,
+    "stability": 40.0,
+    "volume_ratio": 4.48,
+    "rel_index": -2.36,
+    "rel_sector": null,
+    "rsi": 40.0,
+    "momentum_change": "stärker",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|SHORT|VET-USD|3",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "SHORT",
+    "rank": 3,
+    "symbol": "VET-USD",
+    "name": "VeChain",
+    "signal": "BEOBACHTEN",
+    "score": 64.0,
+    "signal_price": 0.0046,
+    "day_pct": -2.1,
+    "m1": -1.05,
+    "m2": -1.77,
+    "m3": -1.26,
+    "stability": 55.0,
+    "volume_ratio": 0.86,
+    "rel_index": -3.0,
+    "rel_sector": null,
+    "rsi": 36.0,
+    "momentum_change": "stärker",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|SHORT|IOTA-USD|4",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "SHORT",
+    "rank": 4,
+    "symbol": "IOTA-USD",
+    "name": "IOTA",
+    "signal": "BEOBACHTEN",
+    "score": 63.0,
+    "signal_price": 0.0312,
+    "day_pct": -2.64,
+    "m1": -1.08,
+    "m2": -1.16,
+    "m3": -0.88,
+    "stability": 53.0,
+    "volume_ratio": 0.71,
+    "rel_index": -3.54,
+    "rel_sector": null,
+    "rsi": 32.5,
+    "momentum_change": "stärker",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|SHORT|CRV-USD|5",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "SHORT",
+    "rank": 5,
+    "symbol": "CRV-USD",
+    "name": "Curve DAO",
+    "signal": "BEOBACHTEN",
+    "score": 62.0,
+    "signal_price": 0.1691,
+    "day_pct": -2.31,
+    "m1": -0.88,
+    "m2": -1.0,
+    "m3": -0.82,
+    "stability": 55.0,
+    "volume_ratio": 1.3,
+    "rel_index": -3.21,
+    "rel_sector": null,
+    "rsi": 44.9,
+    "momentum_change": "stärker",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|SHORT|INJ-USD|6",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "SHORT",
+    "rank": 6,
+    "symbol": "INJ-USD",
+    "name": "Injective",
+    "signal": "BEOBACHTEN",
+    "score": 60.0,
+    "signal_price": 6.087,
+    "day_pct": -2.39,
+    "m1": -1.43,
+    "m2": -2.36,
+    "m3": -0.77,
+    "stability": 33.0,
+    "volume_ratio": 0.87,
+    "rel_index": -3.29,
+    "rel_sector": null,
+    "rsi": 37.0,
+    "momentum_change": "stärker",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|SHORT|DOT-USD|7",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "SHORT",
+    "rank": 7,
+    "symbol": "DOT-USD",
+    "name": "Polkadot",
+    "signal": "BEOBACHTEN",
+    "score": 60.0,
+    "signal_price": 0.6337,
+    "day_pct": -0.78,
+    "m1": -0.98,
+    "m2": -1.55,
+    "m3": -1.17,
+    "stability": 62.0,
+    "volume_ratio": 1.33,
+    "rel_index": -1.68,
+    "rel_sector": null,
+    "rsi": 38.9,
+    "momentum_change": "stärker",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|SHORT|ROSE-USD|8",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "SHORT",
+    "rank": 8,
+    "symbol": "ROSE-USD",
+    "name": "Oasis Network",
+    "signal": "BEOBACHTEN",
+    "score": 58.0,
+    "signal_price": 0.0042,
+    "day_pct": -1.39,
+    "m1": -0.94,
+    "m2": -2.03,
+    "m3": -1.22,
+    "stability": 60.0,
+    "volume_ratio": 0.95,
+    "rel_index": -2.28,
+    "rel_sector": null,
+    "rsi": 37.2,
+    "momentum_change": "schwächer",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|SHORT|OP-USD|9",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "SHORT",
+    "rank": 9,
+    "symbol": "OP-USD",
+    "name": "Optimism",
+    "signal": "BEOBACHTEN",
+    "score": 58.0,
+    "signal_price": 0.07,
+    "day_pct": 2.72,
+    "m1": -1.34,
+    "m2": -1.76,
+    "m3": -2.48,
+    "stability": 50.0,
+    "volume_ratio": 14.71,
+    "rel_index": 1.82,
+    "rel_sector": null,
+    "rsi": 40.0,
+    "momentum_change": "stärker",
+    "return_1h_pct": null,
+    "return_2h_pct": null,
+    "return_eod_pct": null,
+    "max_favorable_pct": null,
+    "max_adverse_pct": null,
+    "outcome_complete": false
+  },
+  {
+    "id": "20261129T212523Z|Krypto|SHORT|ANKR-USD|10",
+    "scan_time_utc": "2026-11-29T21:25:23.982709+00:00",
+    "scan_time_vienna": "2026-11-29T22:25:23.982709+01:00",
+    "signal_time_ny": "2026-11-29T16:25:23.982709-05:00",
+    "universe": "Krypto",
+    "direction": "SHORT",
+    "rank": 10,
+    "symbol": "ANKR-USD",
+    "name": "Ankr",
+    "signal": "BEOBACHTEN",
+    "score": 57.0,
+    "signal_price": 0.003,
+    "day_pct": -0.98,
+    "m1": -1.43,
+    "m2": -2.15,
+    "m3": -1.14,
+    "stability": 52.0,
+    "volume_ratio": 0.65,
+    "rel_index": -1.88,
+    "rel_sector": null,
+    "rsi": 35.3,
+    "momentum_change": "stärker",
     "return_1h_pct": null,
     "return_2h_pct": null,
     "return_eod_pct": null,
